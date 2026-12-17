@@ -1,12 +1,13 @@
 {
-  "versionCode": 2026121701,
-  "versionName": "7.0.0",
-  "apk": "https://raw.githubusercontent.com/krundall/atempo-updates/main/Atempo-7.0.0.apk",
+  "versionCode": 2026121702,
+  "versionName": "7.1.0",
+  "apk": "https://raw.githubusercontent.com/krundall/atempo-updates/main/Atempo-7.1.0.apk",
   "notes": [
-    "Groceries: type it, Walmart opens right in the app, tap the one you want, Add to my list",
-    "Running total, a tax guess, and how far you are from free delivery (Delivery or Pickup)",
-    "Add to cart or Add all to cart, straight into your own Walmart cart",
-    "Dinners you build yourself: one tap puts the stuff on your list, Plan it puts it on your day",
-    "We're out of... and Reorder last time"
+    "As many grocery lists as you want. Tap the list name up top",
+    "Add all to cart lets you pick which lists go in",
+    "Plus and minus on every item, and a cleaner list",
+    "Price watch: red up arrow if it costs more than last time",
+    "Budget per list, Usual quick taps, and a Kids asked for pile",
+    "The ? button walks you through all of it in pictures"
   ]
 }
