@@ -1,11 +1,12 @@
 {
-  "versionCode": 2026113001,
-  "versionName": "6.9.2",
-  "apk": "https://raw.githubusercontent.com/krundall/atempo-updates/main/Atempo-6.9.2.apk",
+  "versionCode": 2026121701,
+  "versionName": "7.0.0",
+  "apk": "https://raw.githubusercontent.com/krundall/atempo-updates/main/Atempo-7.0.0.apk",
   "notes": [
-    "My lists: spring cleaning, to do, winter cleaning and your own lists",
-    "Plan it puts a list item on your day, and finishing it checks it off",
-    "Paste a list, one thing per line, and each line becomes its own item",
-    "Search box for saved tasks, with your most used ones first"
+    "Groceries: type it, Walmart opens right in the app, tap the one you want, Add to my list",
+    "Running total, a tax guess, and how far you are from free delivery (Delivery or Pickup)",
+    "Add to cart or Add all to cart, straight into your own Walmart cart",
+    "Dinners you build yourself: one tap puts the stuff on your list, Plan it puts it on your day",
+    "We're out of... and Reorder last time"
   ]
 }
